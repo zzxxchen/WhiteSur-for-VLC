@@ -1,4 +1,11 @@
-# VLC-whitesur-skin
-GNOME 48 & Whitesur Hybrid Theme
-## screenshot
-![screenshot](https://github.com/zzxxchen/VLC-whitesur-skin/blob/main/screenshot.png)
+# WhiteSur for VLC
+
+A WhiteSur skin for VLC, based on Arc Dark and GNOME 48.
+
+## Screenshot
+
+![screenshot](screenshot.png)
+
+## Download
+
+[vlc-whitesur-dark.vlt](vlc-whitesur-dark.vlt)
